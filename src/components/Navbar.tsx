@@ -30,7 +30,7 @@ const Navbar = () => {
       <div className="container mx-auto px-4 flex items-center justify-between h-16 md:h-20">
         <a href="#home" className="flex items-center gap-2">
           <img src={falconLogo} alt="Falcon Gaming" className="h-10 md:h-12 w-auto rounded" />
-          <span className="font-heading text-2xl md:text-3xl font-bold tracking-wider text-foreground">
+          <span className="font-heading text-2xl md:text-3xl tracking-wide text-foreground">
             FALCON<span className="text-primary"> GAMING</span>
           </span>
         </a>
@@ -46,7 +46,7 @@ const Navbar = () => {
 
         <div className="flex items-center gap-3">
           {/* Lang toggle */}
-          <div className="flex items-center gap-1 text-sm font-heading font-semibold">
+          <div className="flex items-center gap-1 text-sm font-heading">
             <button onClick={() => setLang('ru')} className={`px-2 py-1 rounded transition-colors ${lang === 'ru' ? 'text-accent' : 'text-silver hover:text-foreground'}`}>
               RU
             </button>
@@ -59,7 +59,7 @@ const Navbar = () => {
           {/* Book CTA */}
           <a
             href={`tel:${PHONE_NUMBER}`}
-            className="hidden md:flex items-center gap-2 bg-accent text-accent-foreground px-5 py-2.5 rounded font-heading font-bold text-sm uppercase tracking-wider glow-gold hover:scale-105 transition-transform"
+            className="hidden md:flex items-center gap-2 bg-accent text-accent-foreground px-5 py-2.5 rounded font-heading text-xs uppercase tracking-widest glow-gold hover:scale-105 transition-transform"
           >
             <Phone size={16} />
             {t.nav.book[lang]}
@@ -83,7 +83,7 @@ const Navbar = () => {
             ))}
             <a
               href={`tel:${PHONE_NUMBER}`}
-              className="flex items-center justify-center gap-2 bg-accent text-accent-foreground px-5 py-3 rounded font-heading font-bold text-sm uppercase tracking-wider glow-gold mt-2"
+              className="flex items-center justify-center gap-2 bg-accent text-accent-foreground px-5 py-3 rounded font-heading text-xs uppercase tracking-widest glow-gold mt-2"
             >
               <Phone size={16} />
               {t.nav.book[lang]}

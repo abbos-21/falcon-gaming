@@ -49,8 +49,8 @@ const t = {
     },
     callBtn: { ru: 'Позвонить и забронировать', uz: "Qo'ng'iroq qilib band qilish" },
     hours: {
-      ru: 'Мы на связи ежедневно с 10:00 до 02:00',
-      uz: 'Biz har kuni 10:00 dan 02:00 gacha aloqadamiz',
+      ru: 'Мы на связи 24/7',
+      uz: 'Biz 24/7 aloqadamiz',
     },
     available: { ru: 'Свободно', uz: 'Bo\'sh' },
     occupied: { ru: 'Занято', uz: 'Band' },
@@ -59,10 +59,10 @@ const t = {
   map: {
     heading: { ru: 'Как нас найти', uz: 'Bizni qanday topish mumkin' },
     address: {
-      ru: 'г. Ташкент, Юнусабадский район, ул. Амира Темура, 42',
-      uz: 'Toshkent sh., Yunusobod tumani, Amir Temur ko\'chasi, 42',
+      ru: 'г. Ташкент, Мирзо-Улугбекский район, ул. Олтинтепа, 259',
+      uz: 'Toshkent sh., Mirzo Ulug\'bek tumani, Oltintepa ko\'chasi, 259',
     },
-    openHours: { ru: 'Ежедневно: 10:00 – 02:00', uz: 'Har kuni: 10:00 – 02:00' },
+    openHours: { ru: 'Режим работы: 24/7', uz: 'Ish vaqti: 24/7' },
     taxiBtn: { ru: 'Вызвать такси', uz: 'Taksi chaqirish' },
     taxiNote: {
       ru: 'Откроется приложение Яндекс Go с маршрутом до клуба',
@@ -104,7 +104,7 @@ const t = {
       ru: '© 2026 Falcon Gaming. Все права защищены.',
       uz: '© 2026 Falcon Gaming. Barcha huquqlar himoyalangan.',
     },
-    daily: { ru: 'Ежедневно', uz: 'Har kuni' },
+    daily: { ru: '24/7', uz: '24/7' },
   },
 };
 

@@ -4,19 +4,13 @@ import t from '@/lib/translations';
 import { X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-const galleryColors = [
-  'from-primary/30 to-secondary/40',
-  'from-secondary/40 to-primary/20',
-  'from-accent/20 to-primary/30',
-  'from-primary/20 to-muted/40',
-  'from-secondary/30 to-accent/20',
-  'from-primary/40 to-secondary/20',
-  'from-accent/30 to-primary/20',
-  'from-primary/30 to-accent/30',
-  'from-secondary/20 to-primary/40',
-  'from-primary/20 to-secondary/30',
-  'from-accent/20 to-secondary/40',
-  'from-secondary/40 to-accent/20',
+const galleryImages = [
+  '/images/1.webp',
+  '/images/2.webp',
+  '/images/3.webp',
+  '/images/4.webp',
+  '/images/5.webp',
+  '/images/6.webp',
 ];
 
 const GallerySection = () => {
@@ -27,12 +21,12 @@ const GallerySection = () => {
   return (
     <section id="gallery" className="py-20 md:py-28">
       <div className="container mx-auto px-4">
-        <h2 className="text-silver font-heading text-3xl md:text-5xl font-bold uppercase tracking-wider text-center mb-16">
+        <h2 className="text-silver font-heading text-3xl md:text-5xl uppercase tracking-wide text-center mb-16">
           {t.gallery.heading[lang]}
         </h2>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-          {Array.from({ length: 12 }, (_, i) => (
+          {galleryImages.map((src, i) => (
             <motion.div
               key={i}
               initial={{ opacity: 0, scale: 0.95 }}
@@ -40,17 +34,17 @@ const GallerySection = () => {
               viewport={{ once: true }}
               transition={{ delay: i * 0.05 }}
               onClick={() => setLightbox(i)}
-              className={`relative aspect-[4/3] rounded-lg overflow-hidden cursor-pointer group bg-gradient-to-br ${galleryColors[i]} border border-border`}
+              className="relative aspect-[4/3] rounded-lg overflow-hidden cursor-pointer group border border-border"
             >
-              {/* Geometric triangle decoration */}
-              <div className="absolute inset-0 triangle-pattern opacity-20" />
-              <div className="absolute inset-0 flex items-center justify-center">
-                <span className="font-heading text-4xl font-bold text-foreground/20 uppercase">{captions[i]}</span>
-              </div>
+              <img
+                src={src}
+                alt={captions[i]}
+                className="w-full h-full object-cover"
+              />
 
               {/* Hover overlay */}
               <div className="absolute inset-0 bg-background/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <span className="font-heading text-lg font-bold text-foreground uppercase tracking-wider">{captions[i]}</span>
+                <span className="font-heading text-base text-foreground uppercase tracking-widest">{captions[i]}</span>
               </div>
             </motion.div>
           ))}
@@ -70,9 +64,12 @@ const GallerySection = () => {
             <button onClick={() => setLightbox(null)} className="absolute top-6 right-6 text-silver hover:text-foreground">
               <X size={32} />
             </button>
-            <div className={`w-full max-w-3xl aspect-[4/3] rounded-lg bg-gradient-to-br ${galleryColors[lightbox]} border border-border flex items-center justify-center`}>
-              <div className="triangle-pattern absolute inset-0 opacity-20 rounded-lg" />
-              <span className="font-heading text-4xl font-bold text-foreground uppercase tracking-wider">{captions[lightbox]}</span>
+            <div className="w-full max-w-3xl aspect-[4/3] rounded-lg overflow-hidden border border-border">
+              <img
+                src={galleryImages[lightbox]}
+                alt={captions[lightbox]}
+                className="w-full h-full object-cover"
+              />
             </div>
           </motion.div>
         )}

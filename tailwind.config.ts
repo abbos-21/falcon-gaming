@@ -14,8 +14,8 @@ export default {
     },
     extend: {
       fontFamily: {
-        heading: ['Rajdhani', 'sans-serif'],
-        body: ['Inter', 'sans-serif'],
+        heading: ['Russo One', 'sans-serif'],
+        body: ['Noto Sans', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",

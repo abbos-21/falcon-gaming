@@ -19,7 +19,7 @@ const FooterSection = () => {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Quick Links */}
           <div>
-            <h4 className="font-heading text-sm font-bold text-silver uppercase tracking-wider mb-4">{t.footer.quickLinks[lang]}</h4>
+            <h4 className="font-heading text-xs text-silver uppercase tracking-widest mb-4">{t.footer.quickLinks[lang]}</h4>
             <ul className="space-y-2">
               {links.map(l => (
                 <li key={l.href}><a href={l.href} className="text-muted-foreground text-sm hover:text-foreground transition-colors">{l.label}</a></li>
@@ -29,12 +29,12 @@ const FooterSection = () => {
 
           {/* Contact */}
           <div>
-            <h4 className="font-heading text-sm font-bold text-silver uppercase tracking-wider mb-4">{t.footer.contactInfo[lang]}</h4>
+            <h4 className="font-heading text-xs text-silver uppercase tracking-widest mb-4">{t.footer.contactInfo[lang]}</h4>
             <div className="space-y-2 text-muted-foreground text-sm">
               <p>{t.map.address[lang]}</p>
               <p>+998 90 123 45 67</p>
               <div className="flex gap-3 mt-2">
-                <a href="https://t.me/falcongaming" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">Telegram</a>
+                <a href="https://t.me/falcon_gaming_uz" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">Telegram</a>
                 <a href="https://wa.me/998901234567" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">WhatsApp</a>
               </div>
             </div>
@@ -42,13 +42,13 @@ const FooterSection = () => {
 
           {/* Hours */}
           <div>
-            <h4 className="font-heading text-sm font-bold text-silver uppercase tracking-wider mb-4">{t.footer.openingHours[lang]}</h4>
-            <p className="text-muted-foreground text-sm">{t.footer.daily[lang]}: 10:00 – 02:00</p>
+            <h4 className="font-heading text-xs text-silver uppercase tracking-widest mb-4">{t.footer.openingHours[lang]}</h4>
+            <p className="text-muted-foreground text-sm">{t.footer.daily[lang]}</p>
           </div>
 
           {/* Social */}
           <div>
-            <h4 className="font-heading text-sm font-bold text-silver uppercase tracking-wider mb-4">{t.footer.socialMedia[lang]}</h4>
+            <h4 className="font-heading text-xs text-silver uppercase tracking-widest mb-4">{t.footer.socialMedia[lang]}</h4>
             <div className="flex gap-3 text-muted-foreground text-sm">
               {['Telegram', 'Instagram', 'YouTube', 'TikTok'].map(s => (
                 <a key={s} href="#" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition-colors">{s}</a>

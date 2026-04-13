@@ -21,7 +21,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-bold uppercase tracking-wider text-foreground leading-tight"
+          className="font-heading text-5xl sm:text-6xl md:text-7xl lg:text-8xl uppercase tracking-wide text-foreground leading-tight"
         >
           {t.hero.tagline[lang]}
         </motion.h1>
@@ -30,7 +30,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.5 }}
-          className="mt-6 text-silver text-lg md:text-xl max-w-3xl mx-auto leading-relaxed"
+          className="mt-6 text-silver text-lg md:text-xl max-w-3xl mx-auto leading-relaxed font-light"
         >
           {t.hero.subtitle[lang]}
         </motion.p>
@@ -40,7 +40,7 @@ const HeroSection = () => {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.8 }}
-          className="inline-flex items-center mt-10 bg-accent text-accent-foreground px-8 py-4 rounded font-heading font-bold text-lg uppercase tracking-wider glow-gold hover:scale-105 transition-transform"
+          className="inline-flex items-center mt-10 bg-accent text-accent-foreground px-8 py-4 rounded font-heading text-base uppercase tracking-widest glow-gold hover:scale-105 transition-transform"
         >
           {t.hero.cta[lang]}
         </motion.a>

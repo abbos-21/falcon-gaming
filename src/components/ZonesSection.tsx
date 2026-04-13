@@ -20,7 +20,7 @@ const ZonesSection = () => {
   return (
     <section id="zones" className="py-20 md:py-28">
       <div className="container mx-auto px-4">
-        <h2 className="text-silver font-heading text-3xl md:text-5xl font-bold uppercase tracking-wider text-center mb-16">
+        <h2 className="text-silver font-heading text-3xl md:text-5xl uppercase tracking-wide text-center mb-16">
           {t.zones.heading[lang]}
         </h2>
 
@@ -35,27 +35,27 @@ const ZonesSection = () => {
               className={`relative bg-glass rounded-lg p-6 ${z.border} ${z.glow} hover:scale-[1.02] transition-transform`}
             >
               {z.best && (
-                <div className="absolute -top-3 right-4 bg-accent text-accent-foreground px-3 py-1 rounded text-xs font-heading font-bold uppercase tracking-wider">
+                <div className="absolute -top-3 right-4 bg-accent text-accent-foreground px-3 py-1 rounded text-xs font-heading uppercase tracking-widest">
                   {t.zones.bestBadge[lang]}
                 </div>
               )}
 
-              <h3 className="font-heading text-2xl font-bold text-foreground uppercase tracking-wider">{z.name}</h3>
-              <p className="text-muted-foreground text-sm mt-1">{z.pcs} {t.zones.computers[lang]}</p>
+              <h3 className="font-heading text-xl text-foreground uppercase tracking-wide">{z.name}</h3>
+              <p className="text-muted-foreground text-sm mt-1 font-light">{z.pcs} {t.zones.computers[lang]}</p>
 
               <div className="mt-6 space-y-3">
                 <div className="flex justify-between items-baseline">
                   <span className="text-silver text-sm">{t.zones.hourly[lang]}</span>
-                  <span className="font-heading text-2xl font-bold text-foreground">{z.hourly} {currency[lang]}</span>
+                  <span className="font-heading text-xl text-foreground">{z.hourly} {currency[lang]}</span>
                 </div>
                 <div className="border-t border-border" />
                 <div className="flex justify-between items-baseline">
                   <span className="text-silver text-sm">{t.zones.hours3[lang]}</span>
-                  <span className="font-heading text-xl font-bold text-foreground">{z.h3} {currency[lang]}</span>
+                  <span className="font-heading text-lg text-foreground">{z.h3} {currency[lang]}</span>
                 </div>
                 <div className="flex justify-between items-baseline">
                   <span className="text-silver text-sm">{t.zones.hours5[lang]}</span>
-                  <span className="font-heading text-xl font-bold text-foreground">{z.h5} {currency[lang]}</span>
+                  <span className="font-heading text-lg text-foreground">{z.h5} {currency[lang]}</span>
                 </div>
               </div>
 
@@ -63,7 +63,7 @@ const ZonesSection = () => {
 
               <a
                 href={`tel:${PHONE}`}
-                className={`mt-6 flex items-center justify-center gap-2 w-full py-3 rounded font-heading font-bold text-sm uppercase tracking-wider hover:scale-105 transition-transform ${z.btnClass}`}
+                className={`mt-6 flex items-center justify-center gap-2 w-full py-3 rounded font-heading text-xs uppercase tracking-widest hover:scale-105 transition-transform ${z.btnClass}`}
               >
                 <Phone size={14} />
                 {t.zones.bookBtn[lang]}

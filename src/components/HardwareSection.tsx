@@ -32,7 +32,7 @@ const HardwareSection = () => {
   return (
     <section id="hardware" className="py-20 md:py-28">
       <div className="container mx-auto px-4">
-        <h2 className="text-silver font-heading text-3xl md:text-5xl font-bold uppercase tracking-wider text-center mb-16">
+        <h2 className="text-silver font-heading text-3xl md:text-5xl uppercase tracking-wide text-center mb-16">
           {t.hardware.heading[lang]}
         </h2>
 
@@ -46,7 +46,7 @@ const HardwareSection = () => {
               transition={{ delay: i * 0.1 }}
               className={`bg-glass rounded-lg p-6 ${s.border} hover:scale-[1.02] transition-transform`}
             >
-              <h3 className="font-heading text-xl font-bold text-foreground uppercase tracking-wider mb-4">{s.zone}</h3>
+              <h3 className="font-heading text-lg text-foreground uppercase tracking-wide mb-4">{s.zone}</h3>
 
               <div className="space-y-3 text-sm">
                 <Row icon={<Cpu size={14} />} label={s.cpu} />
@@ -60,7 +60,7 @@ const HardwareSection = () => {
               <div className="mt-6 bg-muted rounded p-3">
                 <div className="flex justify-between items-center mb-2">
                   <span className="text-muted-foreground text-xs uppercase tracking-wider">{t.hardware.avgFps[lang]}</span>
-                  <span className="font-heading font-bold text-lg text-foreground">{s.fps}</span>
+                  <span className="font-heading text-lg text-foreground">{s.fps}</span>
                 </div>
                 <div className="w-full bg-background rounded-full h-2">
                   <div className={`h-2 rounded-full ${s.fpsColor} transition-all`} style={{ width: s.fpsWidth }} />
